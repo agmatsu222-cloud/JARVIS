@@ -1,7 +1,7 @@
 {
-  "name": "スマート予定表",
-  "short_name": "予定表",
-  "description": "月間・週間（A4縦印刷対応）のスケジュール管理とAI文書作成ができる予定表アプリ",
+  "name": "JARVIS",
+  "short_name": "JARVIS",
+  "description": "月間・週間（A4印刷対応）のスケジュール管理とAI文書作成ができる予定表アプリ",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
